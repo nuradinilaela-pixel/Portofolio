@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOLPISLAT - Bola-Bola Pisang Coklat</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto&display=swap');
+
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: #fff8f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ff914d;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        header h1 {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            font-size: 2em;
+        }
+
+        nav ul {
+            list-style: none;
+            background: #8b4513;
+            padding: 10px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 5px 15px;
+        }
+
+        nav ul li a {
+            color: #fff8f0;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffe5b4;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #8b4513;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        section p {
+            color: #333;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        img {
+            width: 80%;
+            max-width: 400px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .produk-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .produk {
+            background-color: #fff;
+            border: 2px solid #ffb366;
+            border-radius: 12px;
+            padding: 15px;
+            width: 260px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .produk img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .tombol {
+            display: inline-block;
+            background-color: #ff914d;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .tombol:hover {
+            background-color: #e67e22;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 20px auto;
+            text-align: left;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #ff914d;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e67e22;
+        }
+
+        footer {
+            background: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #ffcf91;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BOLPISLAT</h1>
+        <p>Bola-Bola Pisang Coklat | Manis, Renyah, Lumer di Mulut!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- BERANDA -->
+    <section id="beranda">
+        <h2>Selamat Datang di BOLPISLAT!</h2>
+        <p><b>BOLPISLAT (Bola-Bola Pisang Coklat)</b> adalah jajanan manis berbahan dasar pisang pilihan, dibentuk bulat, dibaluri tepung panir, dan digoreng hingga renyah. Keunikannya ada pada isian coklat batangan yang lumer saat digigit.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Pisang_goreng_bola.jpg" alt="Bolpislat">
+        <p><a href="#produk" class="tombol">Lihat Produk</a></p>
+    </section>
+
+    <!-- PROFIL -->
+    <section id="profil">
+        <h2>Tentang BOLPISLAT</h2>
+        <p>Kami menghadirkan camilan modern berbahan dasar pisang dengan cita rasa khas Nusantara. Dengan konsep <i>“crispy outside, melty inside”</i>, Bolpislat cocok untuk semua kalangan — terutama anak muda dan pelajar yang suka jajanan manis dan praktis.</p>
+        <p>Tujuan website ini adalah untuk memperkenalkan dan memudahkan pembeli dalam memesan produk Bolpislat tanpa perlu datang langsung ke toko.</p>
+    </section>
+
+    <!-- PRODUK -->
+    <section id="produk">
+        <h2>Daftar Produk</h2>
+        <div class="produk-list">
+            <div class="produk">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Chocolate_truffle_assortment.jpg" alt="Bolpislat Original">
+                <h3>Bolpislat Original</h3>
+                <p>Rasa manis legit dari pisang dan coklat lumer di dalamnya.</p>
+                <p><b>Harga: Rp7.000 / porsi</b></p>
+                <a href="https://wa.me/6282125394701?text=Halo%20saya%20ingin%20memesan%20Bolpislat%20Original" target="_blank" class="tombol">Pesan via WhatsApp</a>
+            </div>
+
+            <div class="produk">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Banana_chocolate_balls.jpg" alt="Bolpislat Keju">
+                <h3>Bolpislat Keju</h3>
+                <p>Paduan pisang, coklat, dan taburan keju yang gurih.</p>
+                <p><b>Harga: Rp10.000 / porsi</b></p>
+                <a href="https://wa.me/6282125394701?text=Halo%20saya%20ingin%20memesan%20Bolpislat%20Keju" target="_blank" class="tombol">Pesan via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>📍 Alamat: Jl. Ki Hajar Dewantara No.14A, Dangdeur, Kec. Subang, Kabupaten Subang, Jawa Barat 41211</p>
+        <p>📞 WhatsApp: <a href="https://wa.me/6282125394701" target="_blank">082125394701</a></p>
+        <p>📧 Email: <a href="mailto:bolpislat@gmail.com">bolpislat@gmail.com</a></p>
+
+        <h3>Kirim Pesan</h3>
+        <form>
+            <label>Nama:</label>
+            <input type="text" placeholder="Masukkan nama anda" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Masukkan email anda" required>
+
+            <label>Pesan:</label>
+            <textarea rows="4" placeholder="Tulis pesan atau pesanan di sini..." required></textarea>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 BOLPISLAT | Bola-Bola Pisang Coklat</p>
+        <p>📍 <a href="https://maps.google.com/?q=Jl.+Ki+Hajar+Dewantara+No.14A,+Dangdeur,+Subang,+Jawa+Barat" target="_blank">Jl. Ki Hajar Dewantara No.14A, Subang</a></p>
+        <p>📞 <a href="https://wa.me/6282125394701" target="_blank">082125394701</a></p>
+    </footer>
+
+</body>
+</html>
